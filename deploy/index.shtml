@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <h3>Deployment Page</h3>
+
+    <em>Name: Adesola Adekoga </em> 
+    <hr>
+    <em>Github Location: </em>
+    <em>Render Location: </em> <a href="https://cmsc335-deploymentmovies.onrender.com"> https://cmsc335-deploymentmovies.onrender.com </a>
+    <em>Clearing Database Movies: </em> <a href="https://cmsc335-deploymentmovies.onrender.com"
+    <em>Inserting Movies: </em>
+    <em>List Movies: </em>
+
+<body>
+    
+</body>
+</html>

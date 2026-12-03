@@ -1,7 +1,7 @@
 const express = require("express");
 const app = express();
 const path = require("path");
-const portNumber = 7003;
+const portNumber = 7003 || process.env.PORT;
 const bodyParser = require("body-parser");
 const { MongoClient, ServerApiVersion } = require("mongodb");
 
